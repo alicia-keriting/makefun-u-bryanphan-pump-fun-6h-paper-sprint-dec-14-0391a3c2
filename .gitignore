@@ -1,0 +1,5 @@
+# local research tooling and run output; the entry ships main.ts, strategy.ts and vendor/ only
+tools/
+out/
+node_modules/
+*.tar.gz
